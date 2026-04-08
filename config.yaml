@@ -1,0 +1,24 @@
+watermark:
+  auto_detect: true
+  region: null
+  corner: "bottom-right"
+  margin: 10
+  detect_probe_frames: 8
+  detect_roi_ratio: 0.4
+  detect_min_area_ratio: 0.00002
+  detect_max_area_ratio: 0.1
+
+inpainting:
+  model: "lama"
+  device: "auto"
+  batch_size: 8
+
+video:
+  temp_dir: "./.tmp/wm_remover"
+  preserve_audio: true
+  output_suffix: "_clean"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  max_upload_mb: 500
